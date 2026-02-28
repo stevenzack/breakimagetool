@@ -1,0 +1,1 @@
+wails build -clean -platform windows/amd64 -ldflags="-s -w -H=windowsgui" -upx 
